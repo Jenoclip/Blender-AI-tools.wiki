@@ -2,7 +2,7 @@
 <br></br>
 # Общая информация
 - **Положение инструмента:** _Edit mode > Панель инструментов > Группа инструментов Loop cut_
- ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ <img width="180" height="126" alt="image" src="https://github.com/user-attachments/assets/62b0ac17-0d81-4c24-b021-f542a54b3eeb"/>
+<img width="180" height="126" alt="image" src="https://github.com/user-attachments/assets/62b0ac17-0d81-4c24-b021-f542a54b3eeb"/>
 
 - **Путь к аддону:** _[tools/edge_to_edge_cut.py](https://github.com/Jenoclip/Blender-AI-tools/blob/main/tools/edge_to_edge_cut.py)_
 <br></br><br></br><br>
