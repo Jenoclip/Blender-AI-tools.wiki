@@ -8,7 +8,7 @@
 - [**Quick exact CSG**](https://github.com/Jenoclip/Blender-AI-tools/wiki/Quick-exact-CSG) <sub><img src="https://img.shields.io/badge/Object%20Mode-5CBD46?style=flat" alt="Static Badge" height=14></sub>
 
 ## Коррекция форм геометрии
-- **Snap vertices to grid** <sub><img src="https://img.shields.io/badge/Edit%20Mode-CF7100?style=flat" alt="Static Badge" height=14></sub>
+- [**Snap vertices to grid**](https://github.com/Jenoclip/Blender-AI-tools/wiki/Snap-vertices-to-grid) <sub><img src="https://img.shields.io/badge/Edit%20Mode-CF7100?style=flat" alt="Static Badge" height=14></sub>
 - [**Quick exact CSG**](https://github.com/Jenoclip/Blender-AI-tools/wiki/Quick-exact-CSG) <sub><img src="https://img.shields.io/badge/Object%20Mode-5CBD46?style=flat" alt="Static Badge" height=14></sub>
 
 ## Работа с выделением геометрии
