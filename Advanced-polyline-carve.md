@@ -2,7 +2,7 @@
 <br></br>
 # Общая информация
 - **Положение инструмента:** _Edit mode | Object mode > Панель инструментов > Низ списка_
- ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌<img width="232" height="168" alt="image" src="https://github.com/user-attachments/assets/6fec7c8d-c2de-4ea2-a192-19dc2f11710b" />
+<img width="232" height="168" alt="image" src="https://github.com/user-attachments/assets/6fec7c8d-c2de-4ea2-a192-19dc2f11710b" />
 
 - **Путь к аддону:** _[tools/polyline_carve_advanced.py](https://github.com/Jenoclip/Blender-AI-tools/blob/main/tools/polyline_carve_advanced.py)_
 <br></br><br></br><br>
