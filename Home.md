@@ -15,7 +15,7 @@
 - [**Selection filter**](https://github.com/Jenoclip/Blender-AI-tools/wiki/Selection-Filter) <sub><img src="https://img.shields.io/badge/Edit%20Mode-CF7100?style=flat" alt="Static Badge" height=14></sub>
 
 ## Создание массивов объектов
-- **Array copy tool** <sub><img src="https://img.shields.io/badge/Object%20Mode-5CBD46?style=flat" alt="Static Badge" height=14></sub>
+- [**Array copy tool**](https://github.com/Jenoclip/Blender-AI-tools/wiki/Array-copy-tool) <sub><img src="https://img.shields.io/badge/Object%20Mode-5CBD46?style=flat" alt="Static Badge" height=14></sub>
 
 ## Другое
 - [**Quick exact CSG**](https://github.com/Jenoclip/Blender-AI-tools/wiki/Quick-exact-CSG) <sub><img src="https://img.shields.io/badge/Object%20Mode-5CBD46?style=flat" alt="Static Badge" height=14>
