@@ -2,7 +2,7 @@
 <br></br>
 # Общая информация
 - **Положение инструмента:**
-  - **В selection:** _Edit mode > Selection_
+  - **В edit mode:** _Edit mode > Select_
   - **В sidebar:** _Edit mode > Sidebar (стандартный бинд N) > Filter_
 <img width="250" height="228" alt="image" src="https://github.com/user-attachments/assets/d037a82c-42ec-470e-b071-bf6b5a1fb1b5" />
 <img width="272" height="274" alt="image" src="https://github.com/user-attachments/assets/098b6223-a061-48cc-9cab-94a70be2f2fe" />
